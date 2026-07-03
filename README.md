@@ -4,6 +4,12 @@ A production-inspired monitoring and observability platform built on Microsoft A
 
 The project is designed as a portfolio demonstration of infrastructure as code, Linux operations, monitoring, alerting, automation, security, and operational documentation. Azure is the first cloud implementation; the observability configuration and project vocabulary remain portable so that an AWS implementation can be added later.
 
+## Dashboard
+
+![Grafana Cloud Monitoring Node Overview](screenshots/07-grafana-node-overview.png)
+
+The provisioned Grafana dashboard visualizes CPU, memory, filesystems, uptime, system load, and network throughput from Prometheus and Node Exporter.
+
 ## Project status
 
 **Current phase:** Azure portfolio implementation complete.
@@ -98,6 +104,7 @@ Optional production enhancements:
 - [Documentation index](docs/README.md)
 - [Incident and blocker log](docs/incidents.md)
 - [Final project review](docs/project-review.md)
+- [Complete project explanation, lessons, interview notes, and LinkedIn guide](docs/portfolio-guide.md)
 - [Terraform structure](terraform/README.md)
 
 ## Licence
