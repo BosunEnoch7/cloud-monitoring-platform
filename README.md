@@ -104,7 +104,7 @@ Optional production enhancements:
 - [Documentation index](docs/README.md)
 - [Incident and blocker log](docs/incidents.md)
 - [Final project review](docs/project-review.md)
-- [Complete project explanation, lessons, interview notes, and LinkedIn guide](docs/portfolio-guide.md)
+- [Complete project explanation, engineering decisions, and lessons](docs/portfolio-guide.md)
 - [Terraform structure](terraform/README.md)
 
 ## Licence

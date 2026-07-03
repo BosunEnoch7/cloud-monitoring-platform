@@ -31,6 +31,7 @@ override.tf.json
 *.pfx
 *.p12
 secrets/
+private/
 
 # Generated service data
 prometheus/data/
